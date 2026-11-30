@@ -1,3 +1,5 @@
 import User from "./User.js";
+import Note from "./Note.js";
 
-export { User };
+// Export both models
+export { User, Note };

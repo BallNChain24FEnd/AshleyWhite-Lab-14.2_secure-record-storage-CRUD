@@ -28,6 +28,9 @@ export const authMiddleware = (req, res, next) => {
 
         next();
     } catch (error) {
+        console.log("JWT Error:", error.name);
+        console.log("JWT Message:", error.message);
+
         return res.status(401).json({
             message: "Invalid or expired token."
         });
